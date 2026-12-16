@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.9.0 · 2026-12-16
+
+Ampliación de La carne que hipnotiza. Dos estudios primarios adicionales y una propuesta de contrastes sobre memoria, atención y expectativa.
+
 ## 0.8.1 · 2026-12-16
 
 URL canónica, mapa del sitio, metadatos de citación y descripción para buscadores. El contenido científico permanece igual.
