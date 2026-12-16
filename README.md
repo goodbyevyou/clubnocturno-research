@@ -2,7 +2,7 @@
 
 [Leer CN-001](https://goodbyevyou.github.io/clubnocturno-research/) · [Historial](CHANGELOG.md) · [Cita](CITATION.cff)
 
-**Variabilidad dinámica del sistema psíquico** · versión de trabajo 0.2.0, 16 de diciembre de 2026. Artículo conceptual con cuatro hipótesis. Sin datos experimentales propios, revisión externa ni aplicación clínica. La integración del archivo documental sigue abierta.
+**Variabilidad dinámica del sistema psíquico** · versión de trabajo 0.3.0, 16 de diciembre de 2026. Artículo conceptual con cuatro hipótesis. Sin datos experimentales propios, revisión externa ni aplicación clínica. La integración del archivo documental sigue abierta.
 
 ## Lectura y publicación
 
@@ -14,4 +14,6 @@ En GitHub Pages seleccione Settings → Pages → Deploy from a branch → main 
 
 Modifique index.html y actualice la versión en CITATION.cff y CHANGELOG.md. Registre cada corrección y conserve la distinción entre resultados publicados y predicciones. No suba documentos de trabajo, datos personales ni registros de participantes.
 
-Club Nocturno Research es la firma editorial provisional. Redacción asistida por IA. Derechos reservados en lo aplicable. No se concede una licencia abierta. Las obras citadas pertenecen a sus respectivos titulares.
+Investigador: Ernesto Velázquez González. Redacción asistida por IA.
+
+© 2026 Ernesto Velázquez González · Club Nocturno Research. Todos los derechos reservados en lo aplicable. Se permite leer, descargar para uso personal, compartir el enlace y citar con atribución. Para reproducir el artículo completo, adaptar las ilustraciones o hacer uso comercial se requiere autorización, salvo los usos permitidos por ley o por las condiciones de GitHub.
