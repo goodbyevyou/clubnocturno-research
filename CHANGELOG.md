@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.6.0 · 2026-12-16
+
+Se amplía el marco de regulación emocional, se retira el simulador y se cambia el fondo a azul noche sin modificar los colores del texto.
+
 ## 0.5.0 · 2026-12-16
 
 Comparador de red sin memoria y recurrente, con parámetros ilustrativos. Contactos públicos confirmados.
