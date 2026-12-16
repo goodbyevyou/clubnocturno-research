@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.9.3 · 2026-12-16
+
+Grabado cerebral de portada, subtítulo, resumen y estado. El anuncio editorial se mantiene separado de la investigación.
+
 ## 0.9.2 · 2026-12-16
 
 Se revisa el apartado sobre diferencias individuales para centrarlo en detección, reactividad, persistencia y flexibilidad, sin atribuir perfiles por sexo. Tres referencias adicionales.
