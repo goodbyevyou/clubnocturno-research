@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.9.6 · 2026-12-16
+
+Ojo monocromo y marcos azul y rojo con divisiones relativas en ambas láminas.
+
 ## 0.9.5 · 2026-12-16
 
 Ilustración vectorial original del ojo con los tres encuadres del foco y enlaces recíprocos.
