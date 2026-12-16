@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.9.4 · 2026-12-16
+
+Se recupera la lámina original Variaciones del foco y se conserva el grabado cerebral junto al resumen.
+
 ## 0.9.3 · 2026-12-16
 
 Grabado cerebral de portada, subtítulo, resumen y estado. El anuncio editorial se mantiene separado de la investigación.
