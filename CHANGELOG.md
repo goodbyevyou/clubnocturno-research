@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.4.0 · 2026-12-16
+
+Ejemplo numérico de red artificial y actualización del apartado literario con la portada aportada por el autor.
+
 ## 0.3.0 · 2026-12-16
 
 Se integran cinco textos complementarios y el documento inicial. Se distinguen la variación de estado y la modificación de relaciones, se añade la matriz interpretativa, se amplía el anexo y se documentan autoría y uso público. No se ha comprobado que los textos cubran la totalidad de los siete adjuntos históricos.

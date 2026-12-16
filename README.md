@@ -2,11 +2,11 @@
 
 [Leer CN-001](https://goodbyevyou.github.io/clubnocturno-research/) · [Historial](CHANGELOG.md) · [Cita](CITATION.cff)
 
-**Variabilidad dinámica del sistema psíquico** · versión de trabajo 0.3.0, 16 de diciembre de 2026. Artículo conceptual con cuatro hipótesis. Sin datos experimentales propios, revisión externa ni aplicación clínica. La integración del archivo documental sigue abierta.
+**Variabilidad dinámica del sistema psíquico** · versión de trabajo 0.4.0, 16 de diciembre de 2026. Artículo conceptual con cuatro hipótesis. Sin datos experimentales propios, revisión externa ni aplicación clínica. La integración del archivo documental sigue abierta.
 
 ## Lectura y publicación
 
-Abra index.html en un navegador. Incluye los estilos y dibujos vectoriales originales. No requiere instalación, analítica, cookies ni recursos remotos. Para imprimir use la opción de impresión del navegador.
+Abra index.html en un navegador. Conserve entre-el-cielo-y-el-infierno.jpg junto al artículo. La portada fue aportada por el autor. El HTML incluye los estilos y dibujos vectoriales originales. No requiere instalación, analítica, cookies ni recursos remotos. Para imprimir use la opción de impresión del navegador.
 
 En GitHub Pages seleccione Settings → Pages → Deploy from a branch → main → / (root) → Save. Compruebe la ejecución de Pages en Actions y abra el enlace de lectura. Verifique el índice, el resumen inglés, los diagramas, el anexo y los DOI.
 
