@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.9.8 · 2026-12-16
+
+Espiral independiente y ojo de trazo simple. Se conserva la figura radial.
+
 ## 0.9.7 · 2026-12-16
 
 Patrón de rayos rectos y anillos según la referencia del autor. Tres marcos de color en ambas figuras.
