@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.9.9 · 2026-12-16
+
+Líneas y rótulos de enfoque, campo cercano y periferia en el ojo.
+
 ## 0.9.8 · 2026-12-16
 
 Espiral independiente y ojo de trazo simple. Se conserva la figura radial.
