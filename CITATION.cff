@@ -5,7 +5,7 @@ authors:
   - family-names: "Velázquez González"
     given-names: "Ernesto"
   - name: "Club Nocturno Research"
-version: "0.9.0"
+version: "0.9.1"
 date-released: 2026-12-16
 url: "https://goodbyevyou.github.io/clubnocturno-research/"
 repository-code: "https://github.com/goodbyevyou/clubnocturno-research"

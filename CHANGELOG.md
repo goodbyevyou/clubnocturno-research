@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.9.1 · 2026-12-16
+
+Se distinguen expectativas sociales, experiencias individuales y preferencias declaradas. Dos estudios adicionales y revisión del lenguaje literario.
+
 ## 0.9.0 · 2026-12-16
 
 Ampliación de La carne que hipnotiza. Dos estudios primarios adicionales y una propuesta de contrastes sobre memoria, atención y expectativa.
