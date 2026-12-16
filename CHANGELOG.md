@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.8.0 · 2026-12-16
+
+Cabecera con lámpara y luna, fondo azul casi negro, tipografía editorial e índice adaptable. Se conservan las hipótesis, referencias y figuras.
+
 ## 0.7.0 · 2026-12-16
 
 Fondo azul marino profundo. Dos diagramas vectoriales originales y tres estudios sobre atención, aprendizaje y memoria. Se conserva la separación entre las notas del autor y los resultados de investigación.
