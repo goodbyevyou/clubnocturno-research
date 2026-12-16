@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.8.1 · 2026-12-16
+
+URL canónica, mapa del sitio, metadatos de citación y descripción para buscadores. El contenido científico permanece igual.
+
 ## 0.8.0 · 2026-12-16
 
 Cabecera con lámpara y luna, fondo azul casi negro, tipografía editorial e índice adaptable. Se conservan las hipótesis, referencias y figuras.
