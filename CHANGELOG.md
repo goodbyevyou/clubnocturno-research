@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.5.0 · 2026-12-16
+
+Comparador de red sin memoria y recurrente, con parámetros ilustrativos. Contactos públicos confirmados.
+
 ## 0.4.0 · 2026-12-16
 
 Ejemplo numérico de red artificial y actualización del apartado literario con la portada aportada por el autor.
