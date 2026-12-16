@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.7.0 · 2026-12-16
+
+Fondo azul marino profundo. Dos diagramas vectoriales originales y tres estudios sobre atención, aprendizaje y memoria. Se conserva la separación entre las notas del autor y los resultados de investigación.
+
 ## 0.6.0 · 2026-12-16
 
 Se amplía el marco de regulación emocional, se retira el simulador y se cambia el fondo a azul noche sin modificar los colores del texto.
