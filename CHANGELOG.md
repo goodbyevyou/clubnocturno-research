@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-20 · CN-001 v0.12.0 · CN-002, CN-003 y CN-004 v0.3.0
+
+Ampliación de marcos teóricos y estudios empíricos. CN-002 se reorienta a amplitud, selección y precisión de la atención, con nueva pregunta, revisión, hipótesis, protocolo y bibliografía; la versión de impresiones interpersonales permanece en el historial Git. CN-001 incorpora redes de atención, memoria de trabajo y dinámica del pensamiento; CN-003 incorpora vigilancia y fatiga como comparadores; CN-004 incorpora codificación, historia de selección y una extensión de atención durante el aprendizaje. Se actualizan fichas, catálogo, metadatos y citación. No se añaden resultados propios ni servicios externos de pago.
+
 ## 2026-12-20 · CN-002, CN-003 y CN-004 · Cambio editorial de títulos
 
 Se adoptan los títulos «El cuadro fabricado de la atención», «La quema de la concentración» y «El residuo de la concentración». Se actualizan cabeceras, referencias, fichas y metadatos conservando las URLs y la delimitación metodológica. Los títulos anteriores se conservan en el historial.
