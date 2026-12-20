@@ -6,18 +6,18 @@
 
 ## Publicaciones independientes
 
-- [CN-002 · El cuadro fabricado](cn-002/index.html) — v0.2.0, formación y actualización de impresiones interpersonales.
-- [CN-003 · La quema del foco](cn-003/index.html) — v0.2.0, persistencia atencional y recuperación tras un cambio de objetivo.
-- [CN-004 · El residuo](cn-004/index.html) — v0.2.0, persistencia y transferencia de expectativas aprendidas entre contextos.
+- [CN-002 · El cuadro fabricado de la atención](cn-002/index.html) — v0.2.0, formación y actualización de impresiones interpersonales.
+- [CN-003 · La quema de la concentración](cn-003/index.html) — v0.2.0, persistencia atencional y recuperación tras un cambio de objetivo.
+- [CN-004 · El residuo de la concentración](cn-004/index.html) — v0.2.0, persistencia y transferencia de expectativas aprendidas entre contextos.
 
 CN-001 conserva su papel de artículo general. Cada artículo ofrece una lectura guiada, ejemplos ficticios, fundamentos y glosario, con fuentes adicionales contrastadas. Las fichas conceptuales enlazan a esas explicaciones. La biblioteca editorial nutre las ideas de partida, no constituye evidencia empírica. Cada publicación tiene su URL, bibliografía, protocolo y archivo CITATION.cff. Todo se sirve desde el mismo repositorio de GitHub Pages, sin backend, bases de datos, hosting adicional ni recogida de datos personales.
 
 ## Líneas de investigación de CN-001
 
 - [Programa y método](investigacion/index.html)
-- [CN-001-A · El cuadro fabricado](investigacion/cuadro-fabricado/index.html)
-- [CN-001-B · La quema del foco](investigacion/quema-del-foco/index.html)
-- [CN-001-C · El residuo](investigacion/residuo/index.html)
+- [CN-001-A · El cuadro fabricado de la atención](investigacion/cuadro-fabricado/index.html)
+- [CN-001-B · La quema de la concentración](investigacion/quema-del-foco/index.html)
+- [CN-001-C · El residuo de la concentración](investigacion/residuo/index.html)
 
 Las líneas son propuestas preliminares, no publicaciones con resultados propios. Cada una contiene definiciones, antecedentes, comparadores, indicadores, hipótesis y criterios de revisión.
 

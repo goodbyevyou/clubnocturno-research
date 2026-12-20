@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-20 · CN-002, CN-003 y CN-004 · Cambio editorial de títulos
+
+Se adoptan los títulos «El cuadro fabricado de la atención», «La quema de la concentración» y «El residuo de la concentración». Se actualizan cabeceras, referencias, fichas y metadatos conservando las URLs y la delimitación metodológica. Los títulos anteriores se conservan en el historial.
+
 ## 2026-12-20 · CN-001 v0.11.0 · CN-002, CN-003 y CN-004 v0.2.0
 
 Ampliación editorial y bibliográfica: lecturas guiadas, ejemplos ficticios, secuencias de tres pasos, glosarios, explicaciones de comparadores y límites. Ocho nuevas referencias con DOI (dos por artículo). Las tres fichas y el programa reciben nuevas rutas de lectura. Las ideas editoriales se contrastan con la literatura científica sin publicar documentos privados ni atribuir resultados propios. Se conservan los artículos técnicos, los gráficos, las direcciones permanentes, la página de enlaces y el alojamiento estático.
