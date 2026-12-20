@@ -18,3 +18,11 @@
 .cn-guide .guide-next,.guide-link{font:600 14px/1.65 system-ui}
 @media(max-width:670px){.cn-guide .guide-flow{grid-template-columns:1fr;gap:8px}.cn-guide .guide-case,.cn-guide .guide-evidence{padding:14px}}
 @media print{.cn-guide .guide-flow li,.cn-guide .guide-case,.cn-guide .guide-evidence{background:white;color:black;break-inside:avoid}.cn-guide .guide-flow strong,.cn-guide .guide-glossary dt,.cn-guide .guide-glossary dd{color:black}}
+
+/* Modelos y comparaciones de las propuestas científicas */
+.cn-guide .tablewrap{max-width:100%;overflow-x:auto}
+.cn-guide .tablewrap table{width:100%;min-width:500px;border-collapse:collapse;font:15px/1.55 system-ui,sans-serif}
+.cn-guide .tablewrap th,.cn-guide .tablewrap td{padding:12px;vertical-align:top;text-align:left;border-bottom:1px solid var(--rule)}
+.cn-guide .guide-case p+p{margin-top:14px}
+.cn-guide pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;border:1px solid var(--rule);font:15px/1.55 ui-monospace,monospace}
+@media print{.cn-guide .tablewrap table{min-width:0}.cn-guide .tablewrap{overflow:visible}}

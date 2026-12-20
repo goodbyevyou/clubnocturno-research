@@ -2,15 +2,15 @@
 
 [Leer CN-001](https://goodbyevyou.github.io/clubnocturno-research/) · [Historial](CHANGELOG.md) · [Cita](CITATION.cff)
 
-**Variabilidad dinámica del sistema psíquico** · versión de trabajo 0.12.0, 20 de diciembre de 2026. Artículo conceptual con cuatro hipótesis. Sin datos experimentales propios, revisión externa ni aplicación clínica. La integración del archivo documental sigue abierta.
+**Variabilidad dinámica del sistema psíquico** · versión de trabajo 0.13.0, 20 de diciembre de 2026. Artículo conceptual con cuatro hipótesis. Sin datos experimentales propios, revisión externa ni aplicación clínica. La integración del archivo documental sigue abierta.
 
 ## Publicaciones independientes
 
-- [CN-002 · El cuadro fabricado de la atención](cn-002/index.html) — v0.3.0, amplitud, selección y precisión de la información atendida.
-- [CN-003 · La quema de la concentración](cn-003/index.html) — v0.3.0, persistencia atencional y recuperación tras un cambio de objetivo.
-- [CN-004 · El residuo de la concentración](cn-004/index.html) — v0.3.0, persistencia y transferencia de expectativas aprendidas entre contextos.
+- [CN-002 · El cuadro fabricado de la atención](cn-002/index.html) — v0.4.0, amplitud, selección y precisión de la información atendida.
+- [CN-003 · La quema de la concentración](cn-003/index.html) — v0.4.0, persistencia atencional y recuperación tras un cambio de objetivo.
+- [CN-004 · El residuo de la concentración](cn-004/index.html) — v0.4.0, persistencia y transferencia de expectativas aprendidas entre contextos.
 
-CN-001 conserva su papel de artículo general. Cada artículo ofrece una lectura guiada, ejemplos ficticios, fundamentos y glosario, con fuentes adicionales contrastadas. Las fichas conceptuales enlazan a esas explicaciones. CN-002 se reorienta a la atención visual, con la versión anterior conservada en el historial; CN-003 distingue fatiga y recuperación, y CN-004 añade una extensión que manipula la atención durante el aprendizaje. La biblioteca editorial nutre las ideas de partida, no constituye evidencia empírica. Cada publicación tiene su URL, bibliografía, protocolo y archivo CITATION.cff. Todo se sirve desde el mismo repositorio de GitHub Pages, sin backend, bases de datos, hosting adicional ni recogida de datos personales.
+CN-001 conserva su papel de artículo general. Las cuatro páginas explicitan su condición de propuestas de teoría científica, con principios operativos, modelos rivales y criterios de revisión; no se presentan como teorías ya validadas. Cada artículo ofrece una lectura guiada, ejemplos ficticios, fundamentos y glosario, con fuentes adicionales contrastadas. Las fichas conceptuales enlazan a esas explicaciones. CN-002 se reorienta a la atención visual, con la versión anterior conservada en el historial; CN-003 distingue fatiga y recuperación, y CN-004 añade una extensión que manipula la atención durante el aprendizaje. La biblioteca editorial nutre las ideas de partida, no constituye evidencia empírica. Cada publicación tiene su URL, bibliografía, protocolo y archivo CITATION.cff. Todo se sirve desde el mismo repositorio de GitHub Pages, sin backend, bases de datos, hosting adicional ni recogida de datos personales.
 
 ## Líneas de investigación de CN-001
 

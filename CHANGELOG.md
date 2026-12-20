@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-20 · CN-001 v0.13.0 · CN-002, CN-003 y CN-004 v0.4.0
+
+Formulación de las cuatro propuestas de teoría científica. Se añaden 23 entradas bibliográficas en los cuatro artículos, incluidas referencias metodológicas compartidas; principios delimitados, modelos de contraste, pruebas de equivalencia propuestas y criterios de revisión frente a explicaciones rivales. No se presentan resultados experimentales propios ni se afirma validación de los conceptos. Se actualizan metadatos, archivos de citación, programa y fichas.
+
 ## 2026-12-20 · CN-001 v0.12.0 · CN-002, CN-003 y CN-004 v0.3.0
 
 Ampliación de marcos teóricos y estudios empíricos. CN-002 se reorienta a amplitud, selección y precisión de la atención, con nueva pregunta, revisión, hipótesis, protocolo y bibliografía; la versión de impresiones interpersonales permanece en el historial Git. CN-001 incorpora redes de atención, memoria de trabajo y dinámica del pensamiento; CN-003 incorpora vigilancia y fatiga como comparadores; CN-004 incorpora codificación, historia de selección y una extensión de atención durante el aprendizaje. Se actualizan fichas, catálogo, metadatos y citación. No se añaden resultados propios ni servicios externos de pago.
