@@ -2,15 +2,15 @@
 
 [Leer CN-001](https://goodbyevyou.github.io/clubnocturno-research/) · [Historial](CHANGELOG.md) · [Cita](CITATION.cff)
 
-**Variabilidad dinámica del sistema psíquico** · versión de trabajo 0.10.0, 20 de diciembre de 2026. Artículo conceptual con cuatro hipótesis. Sin datos experimentales propios, revisión externa ni aplicación clínica. La integración del archivo documental sigue abierta.
+**Variabilidad dinámica del sistema psíquico** · versión de trabajo 0.11.0, 20 de diciembre de 2026. Artículo conceptual con cuatro hipótesis. Sin datos experimentales propios, revisión externa ni aplicación clínica. La integración del archivo documental sigue abierta.
 
 ## Publicaciones independientes
 
-- [CN-002 · El cuadro fabricado](cn-002/index.html) — v0.1.0, formación y actualización de impresiones interpersonales.
-- [CN-003 · La quema del foco](cn-003/index.html) — v0.1.0, persistencia atencional y recuperación tras un cambio de objetivo.
-- [CN-004 · El residuo](cn-004/index.html) — v0.1.0, persistencia y transferencia de expectativas aprendidas entre contextos.
+- [CN-002 · El cuadro fabricado](cn-002/index.html) — v0.2.0, formación y actualización de impresiones interpersonales.
+- [CN-003 · La quema del foco](cn-003/index.html) — v0.2.0, persistencia atencional y recuperación tras un cambio de objetivo.
+- [CN-004 · El residuo](cn-004/index.html) — v0.2.0, persistencia y transferencia de expectativas aprendidas entre contextos.
 
-CN-001 conserva su versión de artículo general. Cada publicación tiene su URL, bibliografía, protocolo y archivo CITATION.cff. Todo se sirve desde el mismo repositorio de GitHub Pages, sin backend, bases de datos, hosting adicional ni recogida de datos personales.
+CN-001 conserva su papel de artículo general. Cada artículo ofrece una lectura guiada, ejemplos ficticios, fundamentos y glosario, con fuentes adicionales contrastadas. Las fichas conceptuales enlazan a esas explicaciones. La biblioteca editorial nutre las ideas de partida, no constituye evidencia empírica. Cada publicación tiene su URL, bibliografía, protocolo y archivo CITATION.cff. Todo se sirve desde el mismo repositorio de GitHub Pages, sin backend, bases de datos, hosting adicional ni recogida de datos personales.
 
 ## Líneas de investigación de CN-001
 
