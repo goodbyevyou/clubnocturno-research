@@ -1,3 +1,9 @@
+# Historial de publicaciones
+
+## 2026-12-20 · CN-002 y CN-003 · v0.1.0
+
+Creación de dos documentos de trabajo independientes con resumen bilingüe, pregunta delimitada, antecedentes, comparadores, modelo conceptual, hipótesis, protocolo, análisis, criterios de refutación y bibliografía propia. CN-001 conserva su versión 0.10.0; recibe únicamente cambios editoriales de catálogo y enlaces. CN-004 queda como futura publicación, sin atribuirle un artículo ya publicado. Se conserva alojamiento estático en el repositorio público.
+
 # Versiones de CN-001
 
 ## 0.10.0 · 2026-12-20
