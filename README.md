@@ -8,7 +8,7 @@
 
 - [CN-002 · El cuadro fabricado](cn-002/index.html) — v0.1.0, formación y actualización de impresiones interpersonales.
 - [CN-003 · La quema del foco](cn-003/index.html) — v0.1.0, persistencia atencional y recuperación tras un cambio de objetivo.
-- CN-004 · El residuo — línea futura; [ficha preliminar](investigacion/residuo/index.html), no artículo independiente aún.
+- [CN-004 · El residuo](cn-004/index.html) — v0.1.0, persistencia y transferencia de expectativas aprendidas entre contextos.
 
 CN-001 conserva su versión de artículo general. Cada publicación tiene su URL, bibliografía, protocolo y archivo CITATION.cff. Todo se sirve desde el mismo repositorio de GitHub Pages, sin backend, bases de datos, hosting adicional ni recogida de datos personales.
 

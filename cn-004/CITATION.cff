@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite esta propuesta como documento de trabajo independiente."
+title: "El residuo: Persistencia y transferencia de expectativas aprendidas entre contextos"
+authors:
+  - family-names: "Velázquez González"
+    given-names: "Ernesto"
+version: "0.1.0"
+date-released: 2026-12-20
+url: "https://goodbyevyou.github.io/clubnocturno-research/cn-004/"
+repository-code: "https://github.com/goodbyevyou/clubnocturno-research"

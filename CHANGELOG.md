@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-20 · CN-004 · v0.1.0
+
+Primera publicación independiente de El residuo, delimitada al estudio conductual de transferencia diferida de expectativas aprendidas, con bibliografía comentada, protocolo, comparación de hipótesis, análisis y condiciones de refutación. Se completa el catálogo con CN-002, CN-003 y CN-004; se conserva CN-001 como marco general. No se introducen resultados empíricos ni servicios de pago.
+
 ## 2026-12-20 · CN-002 y CN-003 · v0.1.0
 
 Creación de dos documentos de trabajo independientes con resumen bilingüe, pregunta delimitada, antecedentes, comparadores, modelo conceptual, hipótesis, protocolo, análisis, criterios de refutación y bibliografía propia. CN-001 conserva su versión 0.10.0; recibe únicamente cambios editoriales de catálogo y enlaces. CN-004 queda como futura publicación, sin atribuirle un artículo ya publicado. Se conserva alojamiento estático en el repositorio público.
