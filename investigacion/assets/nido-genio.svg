@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Ilustración conceptual de un nido y el crecimiento de una planta">
+<title>El nido del genio</title>
+<rect width="200" height="200" rx="15" fill="#100e0b"/>
+<circle cx="100" cy="95" r="77" fill="none" stroke="#6a5130" stroke-width="1.5" stroke-dasharray="3 6"/>
+<g fill="none" stroke-linecap="round" stroke-width="3.1">
+<path d="M29 119q25 49 71 49t71-49" stroke="#f2d08d"/>
+<path d="M23 131q31 44 77 44t77-44" stroke="#a97849"/>
+<path d="M42 126q58 38 116 0" stroke="#d3a86a"/>
+<path d="M33 143q67-34 134 0" stroke="#c49356"/>
+<path d="M44 156q56-44 112 0" stroke="#8c6039"/>
+<path d="M56 161l-20-24M74 167l-16-32M125 167l17-32M145 160l18-22" stroke="#bd9159" stroke-width="2"/>
+</g>
+<path d="M100 143V65q0-26 26-35" fill="none" stroke="#f2d08d" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M101 88q-40-4-46-37 31-2 46 37Z" fill="#8caa79" stroke="#c1d0a0" stroke-width="1.5"/>
+<path d="M101 106q32-32 51-20-9 27-51 20Z" fill="#c39c63" stroke="#e8c98e" stroke-width="1.5"/>
+<path d="M104 63q1-34 30-36-2 23-30 36Z" fill="#f2d08d"/>
+<circle cx="100" cy="143" r="6" fill="#f2d08d"/>
+</svg>
