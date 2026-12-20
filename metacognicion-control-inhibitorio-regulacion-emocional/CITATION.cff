@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite esta edición como documento de trabajo; no es una publicación revisada por pares."
+title: "La conciencia antes de la acción: Metacognición, selección de respuestas, control inhibitorio y regulación emocional"
+authors:
+  - family-names: "Velázquez González"
+    given-names: "Ernesto"
+  - name: "Club Nocturno Research"
+version: "0.1.0"
+date-released: 2026-12-20
+url: "https://goodbyevyou.github.io/clubnocturno-research/metacognicion-control-inhibitorio-regulacion-emocional/"
+repository-code: "https://github.com/goodbyevyou/clubnocturno-research"
+keywords:
+  - "metacognición"
+  - "control inhibitorio"
+  - "regulación emocional"
+  - "toma de decisiones"
+  - "autocontrol"
+  - "selección de respuesta"

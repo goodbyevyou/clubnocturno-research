@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Cite esta edición como documento de trabajo; no es una publicación revisada por pares."
+title: "El estrechamiento de la conciencia: Emoción, intensidad motivacional, amplitud atencional y flexibilidad cognitiva"
+authors:
+  - family-names: "Velázquez González"
+    given-names: "Ernesto"
+  - name: "Club Nocturno Research"
+version: "0.1.0"
+date-released: 2026-12-20
+url: "https://goodbyevyou.github.io/clubnocturno-research/emocion-amplitud-atencional-flexibilidad-cognitiva/"
+repository-code: "https://github.com/goodbyevyou/clubnocturno-research"
+keywords:
+  - "emoción"
+  - "ira"
+  - "motivación"
+  - "amplitud atencional"
+  - "flexibilidad cognitiva"
+  - "estrés"
+  - "control ejecutivo"

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite esta edición como documento de trabajo; no es una publicación revisada por pares."
+title: "El segundo teatro: Imaginación mental, memoria episódica y discriminación del origen de la experiencia"
+authors:
+  - family-names: "Velázquez González"
+    given-names: "Ernesto"
+  - name: "Club Nocturno Research"
+version: "0.1.0"
+date-released: 2026-12-20
+url: "https://goodbyevyou.github.io/clubnocturno-research/imaginacion-mental-monitoreo-de-fuentes-memoria/"
+repository-code: "https://github.com/goodbyevyou/clubnocturno-research"
+keywords:
+  - "imaginación mental"
+  - "memoria episódica"
+  - "monitoreo de fuentes"
+  - "percepción"
+  - "confianza"
+  - "simulación mental"

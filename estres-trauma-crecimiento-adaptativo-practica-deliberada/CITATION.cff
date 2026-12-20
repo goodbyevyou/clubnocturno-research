@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite esta edición como documento de trabajo; no es una publicación revisada por pares."
+title: "El nido del genio: Estrés, trauma, adaptación, curiosidad y práctica deliberada en el desarrollo de habilidades"
+authors:
+  - family-names: "Velázquez González"
+    given-names: "Ernesto"
+  - name: "Club Nocturno Research"
+version: "0.1.0"
+date-released: 2026-12-20
+url: "https://goodbyevyou.github.io/clubnocturno-research/estres-trauma-crecimiento-adaptativo-practica-deliberada/"
+repository-code: "https://github.com/goodbyevyou/clubnocturno-research"
+keywords:
+  - "estrés"
+  - "trauma psicológico"
+  - "resiliencia"
+  - "crecimiento postraumático"
+  - "crecimiento adaptativo"
+  - "práctica deliberada"
+  - "concentración"
+  - "curiosidad"
+  - "aprendizaje"
+  - "pericia"

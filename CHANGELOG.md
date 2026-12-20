@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-20 · CN-005 a CN-009 v0.1.0 · Ampliación del catálogo
+
+Se publican cinco documentos de trabajo independientes: dinámica del pensamiento, imaginación y monitoreo de fuentes, emoción y amplitud atencional, metacognición y control de respuesta, y estrés, adaptación y aprendizaje deliberado. Se incorporan 36 entradas bibliográficas con DOI, hipótesis y protocolos propuestos. CN-009 distingue adaptación, trauma y crecimiento percibido de aprendizaje medido; no presupone que la adversidad genere talento. Se actualizan el catálogo, el índice de enlaces, sitemap, metadatos y paleta oscura con acentos diferenciados. No se modifica la versión científica de las publicaciones previas ni sus URLs.
+
 ## 2026-12-20 · CN-001 v0.13.0 · CN-002, CN-003 y CN-004 v0.4.0
 
 Formulación de las cuatro propuestas de teoría científica. Se añaden 23 entradas bibliográficas en los cuatro artículos, incluidas referencias metodológicas compartidas; principios delimitados, modelos de contraste, pruebas de equivalencia propuestas y criterios de revisión frente a explicaciones rivales. No se presentan resultados experimentales propios ni se afirma validación de los conceptos. Se actualizan metadatos, archivos de citación, programa y fichas.
