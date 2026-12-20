@@ -1,5 +1,9 @@
 # Versiones de CN-001
 
+## 0.10.0 · 2026-12-20
+
+Se conservó el artículo principal y se ampliaron tres conceptos provisionales en páginas independientes: cuadro fabricado, quema del foco y residuo. Se incorporaron los tres SVG aportados, definiciones operativas, comparadores, bibliografía anotada, predicciones, criterios de refutación y un programa metodológico común. No se añadieron datos ni se atribuyó validación empírica a los conceptos. Se actualizan navegación, metadatos y mapa del sitio.
+
 ## 0.9.9 · 2026-12-16
 
 Líneas y rótulos de enfoque, campo cercano y periferia en el ojo.

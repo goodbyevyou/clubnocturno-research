@@ -2,7 +2,16 @@
 
 [Leer CN-001](https://goodbyevyou.github.io/clubnocturno-research/) · [Historial](CHANGELOG.md) · [Cita](CITATION.cff)
 
-**Variabilidad dinámica del sistema psíquico** · versión de trabajo 0.9.9, 16 de diciembre de 2026. Artículo conceptual con cuatro hipótesis. Sin datos experimentales propios, revisión externa ni aplicación clínica. La integración del archivo documental sigue abierta.
+**Variabilidad dinámica del sistema psíquico** · versión de trabajo 0.10.0, 20 de diciembre de 2026. Artículo conceptual con cuatro hipótesis. Sin datos experimentales propios, revisión externa ni aplicación clínica. La integración del archivo documental sigue abierta.
+
+## Líneas de investigación de CN-001
+
+- [Programa y método](investigacion/index.html)
+- [CN-001-A · El cuadro fabricado](investigacion/cuadro-fabricado/index.html)
+- [CN-001-B · La quema del foco](investigacion/quema-del-foco/index.html)
+- [CN-001-C · El residuo](investigacion/residuo/index.html)
+
+Las líneas son propuestas preliminares, no publicaciones con resultados propios. Cada una contiene definiciones, antecedentes, comparadores, indicadores, hipótesis y criterios de revisión.
 
 ## Lectura y publicación
 
