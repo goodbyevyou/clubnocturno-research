@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-21 — Actualización de títulos académicos
+
+- Se armonizan los títulos de CN-002 a CN-009 en las publicaciones, catálogo, bio y referencias bibliográficas. Se conservan las denominaciones editoriales, identificadores, rutas y contenido científico. CN-001 mantiene su título.
+
 ## 2026-12-20 · CN-005 a CN-009 v0.1.0 · Ampliación del catálogo
 
 Se publican cinco documentos de trabajo independientes: dinámica del pensamiento, imaginación y monitoreo de fuentes, emoción y amplitud atencional, metacognición y control de respuesta, y estrés, adaptación y aprendizaje deliberado. Se incorporan 36 entradas bibliográficas con DOI, hipótesis y protocolos propuestos. CN-009 distingue adaptación, trauma y crecimiento percibido de aprendizaje medido; no presupone que la adversidad genere talento. Se actualizan el catálogo, el índice de enlaces, sitemap, metadatos y paleta oscura con acentos diferenciados. No se modifica la versión científica de las publicaciones previas ni sus URLs.

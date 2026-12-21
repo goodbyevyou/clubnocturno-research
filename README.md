@@ -6,23 +6,23 @@
 
 ## Publicaciones independientes
 
-- [CN-002 · El cuadro fabricado de la atención](cn-002/index.html) — v0.4.0, amplitud, selección y precisión de la información atendida.
-- [CN-003 · La quema de la concentración](cn-003/index.html) — v0.4.0, persistencia atencional y recuperación tras un cambio de objetivo.
-- [CN-004 · El residuo de la concentración](cn-004/index.html) — v0.4.0, persistencia y transferencia de expectativas aprendidas entre contextos.
-- [CN-005 · El estanque de la conciencia](dinamica-atencion-pensamiento-espontaneo/index.html) — v0.1.0, dinámica de la atención, pensamiento espontáneo y transición entre estados cognitivos.
-- [CN-006 · El segundo teatro](imaginacion-mental-monitoreo-de-fuentes-memoria/index.html) — v0.1.0, imaginación mental, memoria episódica y discriminación del origen de la experiencia.
-- [CN-007 · El estrechamiento de la conciencia](emocion-amplitud-atencional-flexibilidad-cognitiva/index.html) — v0.1.0, emoción, intensidad motivacional, amplitud atencional y flexibilidad cognitiva.
-- [CN-008 · La conciencia antes de la acción](metacognicion-control-inhibitorio-regulacion-emocional/index.html) — v0.1.0, metacognición, selección de respuestas, control inhibitorio y regulación emocional.
-- [CN-009 · El nido del genio](estres-trauma-crecimiento-adaptativo-practica-deliberada/index.html) — v0.1.0, estrés, trauma, adaptación, curiosidad y práctica deliberada en el desarrollo de habilidades.
+- [CN-002 · Distribución selectiva de la atención y precisión perceptiva](cn-002/index.html) — v0.4.0, amplitud, selección y precisión de la información atendida.
+- [CN-003 · Persistencia y desenganche atencional](cn-003/index.html) — v0.4.0, persistencia atencional y recuperación tras un cambio de objetivo.
+- [CN-004 · Transferencia intercontextual de expectativas aprendidas](cn-004/index.html) — v0.4.0, persistencia y transferencia de expectativas aprendidas entre contextos.
+- [CN-005 · Dinámica atencional y pensamiento espontáneo](dinamica-atencion-pensamiento-espontaneo/index.html) — v0.1.0, dinámica de la atención, pensamiento espontáneo y transición entre estados cognitivos.
+- [CN-006 · Monitoreo de fuentes en la imaginación y la memoria episódica](imaginacion-mental-monitoreo-de-fuentes-memoria/index.html) — v0.1.0, imaginación mental, memoria episódica y discriminación del origen de la experiencia.
+- [CN-007 · Modulación afectiva de la atención y flexibilidad cognitiva](emocion-amplitud-atencional-flexibilidad-cognitiva/index.html) — v0.1.0, emoción, intensidad motivacional, amplitud atencional y flexibilidad cognitiva.
+- [CN-008 · Regulación metacognitiva y selección de respuestas](metacognicion-control-inhibitorio-regulacion-emocional/index.html) — v0.1.0, metacognición, selección de respuestas, control inhibitorio y regulación emocional.
+- [CN-009 · Estrés, trauma, adaptación y adquisición de habilidades](estres-trauma-crecimiento-adaptativo-practica-deliberada/index.html) — v0.1.0, estrés, trauma, adaptación, curiosidad y práctica deliberada en el desarrollo de habilidades.
 
 CN-001 conserva su papel de artículo general. Las nueve publicaciones explicitan su condición de propuestas de teoría científica, con principios operativos, modelos rivales y criterios de revisión; no se presentan como teorías ya validadas. Cada artículo ofrece una lectura guiada, ejemplos ficticios, fundamentos y glosario, con fuentes adicionales contrastadas. Las fichas conceptuales enlazan a esas explicaciones. CN-002 se reorienta a la atención visual, con la versión anterior conservada en el historial; CN-003 distingue fatiga y recuperación, y CN-004 añade una extensión que manipula la atención durante el aprendizaje. La biblioteca editorial nutre las ideas de partida, no constituye evidencia empírica. Las cinco incorporaciones usan URLs descriptivas, con títulos y metadatos científicos; los enlaces históricos se conservan. Cada publicación tiene su URL, bibliografía, protocolo y archivo CITATION.cff. Todo se sirve desde el mismo repositorio de GitHub Pages, sin backend, bases de datos, hosting adicional ni recogida de datos personales.
 
 ## Líneas de investigación de CN-001
 
 - [Programa y método](investigacion/index.html)
-- [CN-001-A · El cuadro fabricado de la atención](investigacion/cuadro-fabricado/index.html)
-- [CN-001-B · La quema de la concentración](investigacion/quema-del-foco/index.html)
-- [CN-001-C · El residuo de la concentración](investigacion/residuo/index.html)
+- [CN-001-A · Distribución selectiva de la atención y precisión perceptiva](investigacion/cuadro-fabricado/index.html)
+- [CN-001-B · Persistencia y desenganche atencional](investigacion/quema-del-foco/index.html)
+- [CN-001-C · Transferencia intercontextual de expectativas aprendidas](investigacion/residuo/index.html)
 
 Las líneas son propuestas preliminares, no publicaciones con resultados propios. Cada una contiene definiciones, antecedentes, comparadores, indicadores, hipótesis y criterios de revisión.
 
