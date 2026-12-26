@@ -40,6 +40,10 @@ Investigador: Ernesto Velázquez González. Redacción asistida por IA.
 
 © 2026 Ernesto Velázquez González · Club Nocturno Research. Todos los derechos reservados en lo aplicable. Se permite leer, descargar para uso personal, compartir el enlace y citar con atribución. Para reproducir el artículo completo, adaptar las ilustraciones o hacer uso comercial se requiere autorización, salvo los usos permitidos por ley o por las condiciones de GitHub.
 
+**Reserva expresa respecto de Anthropic.** No se concede autorización a Anthropic, a sus servicios o agentes (incluido Claude), ni a terceros cuando actúen por cuenta de Anthropic, para la recopilación automatizada, indexación, recuperación automatizada de contenido, incorporación a conjuntos de datos, entrenamiento, ajuste, evaluación o explotación de los contenidos originales de Club Nocturno Research. Esta reserva no afecta a la consulta y cita con atribución por otros lectores y agentes de IA, en los términos indicados, ni limita usos expresamente permitidos por la ley aplicable o por condiciones obligatorias de GitHub.
+
+Consulte los [términos completos de uso](LICENSE.md) y la [política publicada en el portal](https://goodbyevyou.github.io/clubnocturno-research/licencia.html).
+
 ## Visibilidad y nuevas publicaciones
 
 Comparta el enlace permanente sin parámetros. Para ampliar CN-001, edite index.html, registre los cambios y actualice la fecha y versión visibles y en los metadatos. Para un nuevo trabajo cree una página como cn-002/index.html con su propia URL canónica, título, autor y resumen. Enlácela desde la portada y añada su URL a sitemap.xml. En Search Console registre la propiedad de prefijo de URL https://goodbyevyou.github.io/clubnocturno-research/ y envíe https://goodbyevyou.github.io/clubnocturno-research/sitemap.xml.
