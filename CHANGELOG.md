@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-30 · CN-012 a CN-014 v0.1.0
+
+Tres documentos de trabajo sobre desconexión moral, repetición y juicio de verdad, e idealización romántica. Se amplían CN-006, CN-007 y CN-008 con referencias cruzadas. Se incorporan las nuevas rutas, archivos de citación y tres líneas al observatorio. La selección bibliográfica es narrativa y los protocolos permanecen sin ejecutar.
+
 ## 2026-12-21 — Actualización de títulos académicos
 
 - Se armonizan los títulos de CN-002 a CN-009 en las publicaciones, catálogo, bio y referencias bibliográficas. Se conservan las denominaciones editoriales, identificadores, rutas y contenido científico. CN-001 mantiene su título.

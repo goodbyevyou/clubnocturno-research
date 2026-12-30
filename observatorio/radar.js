@@ -1,4 +1,4 @@
-const topics=['"sustained attention" AND (vigilance OR fatigue OR reading)','(PTSD OR "posttraumatic stress") AND ("eye tracking" OR "attention bias")','"mind wandering" AND attention','"source monitoring" AND memory','"emotion regulation" AND "inhibitory control"','"deliberate practice" AND learning'];
+const topics=['"sustained attention" AND (vigilance OR fatigue OR reading)','(PTSD OR "posttraumatic stress") AND ("eye tracking" OR "attention bias")','"mind wandering" AND attention','"source monitoring" AND memory','"emotion regulation" AND "inhibitory control"','"deliberate practice" AND learning','"moral disengagement" AND (workplace OR organization OR organisational)','"illusory truth" OR ("truth judgment" AND repetition)','("romantic partner" OR "partner perception") AND (idealization OR projection OR bias)'];
 const menu=document.querySelector('select'), out=document.querySelector('ol'), statusText=document.querySelector('#status'), btn=document.querySelector('button');
 let busy=false;
 async function scan(){
