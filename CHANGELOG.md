@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-30 · Club Nocturno News
+
+Nueva sección pública de divulgación psicológica con tres noticias iniciales, fuentes y DOI, páginas individuales, RSS, enlace a la bio y portada, y sitemap actualizado.
+
 ## 2026-12-30 · CN-015 v0.1.0
 
 Nueva investigación sobre confianza, detección de errores y revisión de decisiones. Ampliación de CN-008, tres referencias verificadas, citación y actualización del catálogo, bio y sitemap.
