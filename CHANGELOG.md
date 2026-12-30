@@ -2,7 +2,7 @@
 
 ## 2026-12-30 · Identidad visual editorial
 
-Lámpara dorada original como icono de pestaña y marca común de Research y News; iconos temáticos originales para publicaciones sin ilustraciones propias y cada noticia. Miniaturas coherentes en portada, catálogo, El Nido del Genio y link bio, con sección de noticias recientes y archivo desplegable. Los iconos son metáforas editoriales, no datos científicos. Se conservan las ilustraciones, contenidos, rutas, licencia y traductor de las publicaciones.
+Lámpara dorada original como icono de pestaña y marca común de Research y News; iconos temáticos originales para publicaciones sin ilustraciones propias y cada noticia. Miniaturas coherentes en portada, catálogo, El Nido del Genio y link bio, con sección de noticias recientes y archivo desplegable. Los iconos son metáforas editoriales, no datos científicos. Cada investigación, noticia y enlace de colección tiene una miniatura exclusiva, sin repetición entre contenidos diferentes; la misma publicación conserva su icono en sus distintos índices. Se conservan las ilustraciones, contenidos, rutas, licencia y traductor de las publicaciones.
 
 ## 2026-12-30 · CN-019 y News
 
