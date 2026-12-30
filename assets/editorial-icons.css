@@ -1,0 +1,23 @@
+/* Club Nocturno: logo original y miniaturas editoriales. Las ilustraciones son simbólicas. */
+.cn-brand-lamp{display:inline-block!important;vertical-align:middle;width:30px!important;height:33px!important;object-fit:contain;margin-right:9px;flex:none}
+.cn-topic-visual{display:flex;justify-content:flex-start;align-items:center;margin:0 0 18px!important;padding:0!important;border:0!important;max-width:100%;background:transparent!important}
+.cn-topic-visual img{display:block;width:114px!important;height:114px!important;max-width:100%;object-fit:contain;border-radius:14px}
+.cn-topic-visual.cn-news-visual{margin:0 0 20px!important}
+.cn-card-icon{display:block!important;width:76px!important;height:76px!important;max-width:100%;object-fit:contain;border-radius:8px}
+.cn-news-thumb{display:block;width:84px;height:84px;object-fit:contain;border-radius:10px;margin:0 0 13px}
+.cn-nido-icon{display:block;width:76px;height:76px;object-fit:contain;margin:0 0 12px}
+.cn-quick-nav{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0 0}
+.cn-quick-nav a{flex:1 1 138px;display:flex;align-items:center;justify-content:center;gap:9px;border:1px solid #494740;background:#111217;color:#efcf8d;text-decoration:none;padding:12px 9px;border-radius:6px;font:600 14px/1.3 system-ui;text-align:center}
+.cn-quick-nav img,.cn-program-icon{width:26px;height:26px;object-fit:contain}
+.cn-quick-nav a:hover,.cn-quick-nav a:focus-visible{border-color:#efcf8d}
+.cn-program{display:flex!important;align-items:center;justify-content:flex-start;gap:12px;text-align:left!important}
+.cn-program .cn-program-icon{flex:0 0 30px;width:30px;height:30px}
+.cn-bio-news{margin:32px 0 0}
+.cn-bio-news .publication{min-height:90px}
+.cn-bio-news .publication .name{font-size:clamp(18px,4.2vw,23px)}
+.cn-bio-news .id{font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.cn-bio-news details{margin-top:14px;border:1px solid #494740;border-radius:6px;padding:0 12px 12px;background:#0e1014}
+.cn-bio-news summary{padding:13px 0;cursor:pointer;color:#e4c58a;font:600 14px/1.4 system-ui}
+.cn-bio-news details:not([open]){padding-bottom:0}
+.cn-bio-news details ul{gap:10px}
+@media(max-width:520px){.cn-topic-visual img{width:90px!important;height:90px!important}.cn-card-icon,.cn-nido-icon{width:60px!important;height:60px!important}.cn-brand-lamp{width:25px!important;height:28px!important;margin-right:7px}.cn-news-thumb{width:72px;height:72px}.cn-quick-nav a{flex-basis:115px}.cn-bio-news details{padding-left:8px;padding-right:8px}}
