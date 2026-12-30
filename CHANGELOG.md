@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-30 · Catálogo editorial
+
+Catálogo de seis libros, portadas individuales extraídas del material facilitado, páginas por obra, consultas de compra por correo, publicidad editorial en News y enlaces desde la bio y Research.
+
 ## 2026-12-30 · Club Nocturno News
 
 Nueva sección pública de divulgación psicológica con tres noticias iniciales, fuentes y DOI, páginas individuales, RSS, enlace a la bio y portada, y sitemap actualizado.
