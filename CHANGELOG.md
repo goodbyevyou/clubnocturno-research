@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-30 · Accesibilidad del selector de traducción
+
+Se sustituyó el fondo amarillo brillante por gris oscuro, texto blanco de alto contraste, contornos neutros y foco visible. El botón indica «Traducir página» al seleccionar un idioma distinto del español. Los controles ocupan el ancho disponible en móviles. Se mantiene el mecanismo existente de Google Translate y no se envía ningún dato adicional.
+
 ## 2026-12-30 · CN-020 y tres noticias sobre identidad
 
 - CN-020 · [Conciencia y protección de la identidad: autojustificación, autoconcepto y razonamiento motivado](conciencia-identidad-autojustificacion-razonamiento-motivado/) · v0.1.0. Hipótesis de La carne que hipnotiza, 12 referencias verificadas (incluidas fuentes históricas y clínicas), protocolo factorial propuesto y límites explícitos. Sin resultados propios ni revisión por pares.

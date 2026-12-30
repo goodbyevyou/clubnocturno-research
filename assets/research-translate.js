@@ -50,7 +50,7 @@
   panel.setAttribute("translate", "no");
   var title = el("strong", "Idioma de lectura / Reading language");
   var row = el("div", "", "cn-translation-row");
-  var label = el("label", "Idioma / Language");
+  var label = el("label", "Seleccionar idioma / Language");
   label.htmlFor = "cn-research-language";
   var select = el("select");
   select.id = "cn-research-language";
@@ -64,7 +64,7 @@
     ? navigator.languages : [navigator.language]);
   var open = el("a", "", "cn-translation-action");
   open.rel = "noopener noreferrer";
-  var note = el("p", "Traducción automática por Google Translate. El idioma inicial se sugiere según las preferencias del navegador; puedes cambiarlo. Consulta y cita el documento original. / Machine translation; consult and cite the original.", "cn-translation-note");
+  var note = el("p", "Selecciona un idioma y pulsa «Traducir página». Google Translate realiza la traducción automáticamente. Consulta y cita el texto original. / Choose a language, then translate. Cite the original.", "cn-translation-note");
   note.id = "cn-translation-note";
   var fallback = el("a", "Google Translate · Websites", "cn-translation-fallback");
   fallback.href = "https://translate.google.com/?op=websites";
@@ -73,7 +73,7 @@
   function update() {
     if (select.value === "es") {
       open.href = original.href;
-      open.textContent = "Versión original / Original";
+      open.textContent = "Ver original / Original";
       open.removeAttribute("target");
     } else {
       var url = new URL("https://translate.google.com/translate");
@@ -82,7 +82,7 @@
       url.searchParams.set("u", original.href);
       open.href = url.href;
       open.target = "_blank";
-      open.textContent = "Traducir / Translate ↗";
+      open.textContent = "Traducir página / Translate";
     }
   }
   select.addEventListener("change", update);
@@ -90,17 +90,19 @@
   row.append(label, select, open);
   panel.append(title, row, note, fallback);
   var style = el("style", [
-    ".cn-translation{box-sizing:border-box;display:block!important;width:100%;max-width:100%;margin:0 0 1.25rem;padding:1rem 1.15rem;border:1px solid #655638;border-radius:12px;background:#171610;color:#f5f2ea;font:normal 0.92rem/1.5 system-ui,sans-serif;overflow-wrap:anywhere}",
-    ".cn-translation strong{display:block;font-size:1rem;color:#e6cb8d;margin-bottom:.5rem}",
-    ".cn-translation-row{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem .75rem}",
-    ".cn-translation label{font-size:.86rem;color:#e7e2d6}",
-    ".cn-translation select,.cn-translation .cn-translation-action{box-sizing:border-box;min-height:42px;border:1px solid #9a8251;border-radius:7px;padding:.5rem .75rem;font:inherit;max-width:100%;text-decoration:none}",
-    ".cn-translation select{background:#242219;color:#f6f2e7;min-width:10rem}",
-    ".cn-translation .cn-translation-action{display:inline-flex;align-items:center;background:#e5c987;color:#17140d;font-weight:650}",
-    ".cn-translation select:focus-visible,.cn-translation a:focus-visible{outline:3px solid #fff;outline-offset:3px}",
-    ".cn-translation p.cn-translation-note{color:#c8c2b1;margin:.55rem 0 .3rem;font-size:.82rem;line-height:1.5}",
-    ".cn-translation a.cn-translation-fallback{font-size:.82rem;color:#e6cb8d;text-decoration:underline}",
-    "@media(max-width:480px){.cn-translation-row{align-items:stretch}.cn-translation label{flex-basis:100%}.cn-translation select{flex:1;min-width:0}.cn-translation .cn-translation-action{flex:0 1 auto}}"
+    "#cn-research-translation{box-sizing:border-box;display:block!important;width:100%;max-width:100%;margin:0 0 1.25rem;padding:1rem 1.15rem;border:1px solid #4b515a;border-radius:12px;background:#13171c;color:#f1f3f5;font:normal 0.92rem/1.5 system-ui,sans-serif;overflow-wrap:anywhere;color-scheme:dark}",
+    "#cn-research-translation > strong{display:block;font-size:1rem;color:#e2d4b8;margin-bottom:.65rem}",
+    "#cn-research-translation .cn-translation-row{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem .75rem}",
+    "#cn-research-translation label{font-size:.87rem;color:#e4e7eb}",
+    "#cn-research-translation select,#cn-research-translation a.cn-translation-action{box-sizing:border-box;min-height:44px;border:1px solid #858d99;border-radius:8px;padding:.65rem .9rem;font:inherit;max-width:100%;text-decoration:none}",
+    "#cn-research-translation select{background:#222830!important;color:#f5f6f8!important;min-width:11rem;color-scheme:dark;cursor:pointer}",
+    "#cn-research-translation select option{background:#222830;color:#f5f6f8}",
+    "#cn-research-translation a.cn-translation-action,#cn-research-translation a.cn-translation-action:link,#cn-research-translation a.cn-translation-action:visited{display:inline-flex;align-items:center;justify-content:center;background:#303740!important;color:#fff!important;border-color:#929ba7;font-weight:650;text-align:center;line-height:1.35}",
+    "#cn-research-translation a.cn-translation-action:hover{background:#434d5b!important;color:#fff!important;border-color:#bbc3ce}",
+    "#cn-research-translation select:focus-visible,#cn-research-translation a:focus-visible{outline:3px solid #a9c6ef;outline-offset:3px}",
+    "#cn-research-translation p.cn-translation-note{color:#c5cad2;margin:.65rem 0 .35rem;font-size:.82rem;line-height:1.5}",
+    "#cn-research-translation a.cn-translation-fallback{font-size:.82rem;color:#cbd2db;text-decoration:underline;text-underline-offset:3px}",
+    "@media(max-width:480px){#cn-research-translation .cn-translation-row{display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;gap:.5rem}#cn-research-translation select,#cn-research-translation a.cn-translation-action{width:100%;min-width:0}}"
   ].join("\n"));
   document.head.appendChild(style);
   main.prepend(panel);
