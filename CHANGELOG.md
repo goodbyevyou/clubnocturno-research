@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-30 · CN-017 y tres noticias científicas
+
+Nueva investigación narrativa sobre memoria reconstructiva e información posterior, ocho referencias verificadas y protocolo no ejecutado. Extensiones en CN-006 y CN-013. Tres noticias del 28 de diciembre sobre dolor y memoria, crítica artística y aprendizaje de vocabulario. Se conserva Mundo real, se actualizan News, RSS, portada, bio, programa, observatorio y sitemap; publicidad rotativa de seis títulos. Sin datos propios.
+
 ## 2026-12-30 · CN-016 y News
 
 Nueva revisión narrativa sobre deseo, placer y transferencia pavloviana-instrumental, siete referencias DOI, hipótesis y protocolo no ejecutado. Extensión de CN-014, catálogo, bio, mapa del sitio y tres noticias con referencias y publicidad editorial. Sin datos propios.
