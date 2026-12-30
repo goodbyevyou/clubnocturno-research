@@ -1,5 +1,13 @@
 # Historial de publicaciones
 
+## 2026-12-30 · CN-020 y tres noticias sobre identidad
+
+- CN-020 · [Conciencia y protección de la identidad: autojustificación, autoconcepto y razonamiento motivado](conciencia-identidad-autojustificacion-razonamiento-motivado/) · v0.1.0. Hipótesis de La carne que hipnotiza, 12 referencias verificadas (incluidas fuentes históricas y clínicas), protocolo factorial propuesto y límites explícitos. Sin resultados propios ni revisión por pares.
+- News · [A veces buscamos información que contradice cómo nos vemos: seis experimentos ponen a prueba la autopercepción](news/2026-12-30-informacion-contraria-autopercepcion/) · estudio 2026-12-05, DOI 10.1038/s44271-026-00558-w.
+- News · [Mostrar el rostro en redes sociales puede aumentar el temor a la evaluación, según un experimento universitario](news/2026-12-30-identificacion-redes-evaluacion-social/) · estudio 2026-12-22, DOI 10.1057/s41599-026-10029-6.
+- News · [El sentido de control no depende solo de cuántas opciones tenemos: un nuevo modelo compara posibilidad y certeza](news/2026-12-30-sentido-control-opciones-certidumbre/) · estudio 2026-12-24, DOI 10.1038/s41562-026-02650-x.
+- Actualizados los índices, link bio, RSS, sitemap, observatorio y conexiones temáticas con CN-012 y CN-015; iconos originales exclusivos. Sin publicar notas privadas ni alterar permisos o licencia.
+
 ## 2026-12-30 · Identidad visual editorial
 
 Lámpara dorada original como icono de pestaña y marca común de Research y News; iconos temáticos originales para publicaciones sin ilustraciones propias y cada noticia. Miniaturas coherentes en portada, catálogo, El Nido del Genio y link bio, con sección de noticias recientes y archivo desplegable. Los iconos son metáforas editoriales, no datos científicos. Cada investigación, noticia y enlace de colección tiene una miniatura exclusiva, sin repetición entre contenidos diferentes; la misma publicación conserva su icono en sus distintos índices. Se conservan las ilustraciones, contenidos, rutas, licencia y traductor de las publicaciones.
