@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-30 · CN-016 y News
+
+Nueva revisión narrativa sobre deseo, placer y transferencia pavloviana-instrumental, siete referencias DOI, hipótesis y protocolo no ejecutado. Extensión de CN-014, catálogo, bio, mapa del sitio y tres noticias con referencias y publicidad editorial. Sin datos propios.
+
 ## 2026-12-30 · Catálogo editorial
 
 Catálogo de seis libros, portadas individuales extraídas del material facilitado, páginas por obra, consultas de compra por correo, publicidad editorial en News y enlaces desde la bio y Research.
