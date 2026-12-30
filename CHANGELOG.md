@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-30 · CN-019 y News
+
+Nueva investigación CN-019 sobre curiosidad epistémica, búsqueda de información y memoria, con diez referencias, visualización comparativa y protocolo no ejecutado. Ampliaciones de CN-009 y CN-018; incorporación a El Nido del Genio, catálogo, bio, observatorio y sitemap. Tres noticias de neurociencia del aprendizaje, organización molecular y depresión, e interacción temprana y conectividad neonatal; fechas de estudio y comunicado diferenciadas, RSS actualizado y publicidad editorial rotativa. Sin resultados propios.
+
 ## 2026-12-30 · CN-018, El Nido del Genio y traducción
 
 Nueva investigación narrativa sobre recuperación activa, práctica espaciada y aprendizaje duradero; ocho referencias verificadas y un protocolo no ejecutado. Extensión de CN-009. Nueva colección temática que organiza siete documentos de trabajo sin duplicar rutas. Selector de idioma con enlace a Google Translate para las 18 investigaciones, sugerencia según el idioma del navegador y acceso al original en español; no cambia los canonical ni produce versiones revisadas. Se actualizan bio, portada, programa, observatorio y sitemap. Sin datos propios.

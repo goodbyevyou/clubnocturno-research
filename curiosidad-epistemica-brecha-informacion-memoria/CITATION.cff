@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite este documento de trabajo."
+title: "Curiosidad epistémica, búsqueda de información y memoria: cómo una pregunta puede favorecer el aprendizaje"
+authors:
+  - name: Club Nocturno Research
+version: 0.1.0
+date-released: 2026-12-30
+url: "https://goodbyevyou.github.io/clubnocturno-research/curiosidad-epistemica-brecha-informacion-memoria/"
+type: article
+abstract: "Cómo las brechas de conocimiento, la curiosidad y la exploración se relacionan con la memoria; evidencia experimental, metaanálisis y límites."
+keywords:
+  - curiosidad epistémica
+  - aprendizaje
+  - memoria
