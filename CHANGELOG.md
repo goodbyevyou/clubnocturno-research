@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-30 · CN-018, El Nido del Genio y traducción
+
+Nueva investigación narrativa sobre recuperación activa, práctica espaciada y aprendizaje duradero; ocho referencias verificadas y un protocolo no ejecutado. Extensión de CN-009. Nueva colección temática que organiza siete documentos de trabajo sin duplicar rutas. Selector de idioma con enlace a Google Translate para las 18 investigaciones, sugerencia según el idioma del navegador y acceso al original en español; no cambia los canonical ni produce versiones revisadas. Se actualizan bio, portada, programa, observatorio y sitemap. Sin datos propios.
+
 ## 2026-12-30 · CN-017 y tres noticias científicas
 
 Nueva investigación narrativa sobre memoria reconstructiva e información posterior, ocho referencias verificadas y protocolo no ejecutado. Extensiones en CN-006 y CN-013. Tres noticias del 28 de diciembre sobre dolor y memoria, crítica artística y aprendizaje de vocabulario. Se conserva Mundo real, se actualizan News, RSS, portada, bio, programa, observatorio y sitemap; publicidad rotativa de seis títulos. Sin datos propios.
