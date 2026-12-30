@@ -2,7 +2,7 @@
 
 ## 2026-12-30 · Accesibilidad del selector de traducción
 
-Se sustituyó el fondo amarillo brillante por gris oscuro, texto blanco de alto contraste, contornos neutros y foco visible. El botón indica «Traducir página» al seleccionar un idioma distinto del español. Los controles ocupan el ancho disponible en móviles. Se mantiene el mecanismo existente de Google Translate y no se envía ningún dato adicional.
+Se sustituyó el fondo amarillo brillante por gris oscuro, texto blanco de alto contraste, contornos neutros y foco visible. El botón indica «Traducir página» al seleccionar un idioma distinto del español. Los controles ocupan el ancho disponible en móviles. Se mantiene el mecanismo existente de Google Translate y no se envía ningún dato adicional. Las referencias al módulo se versionaron para invalidar la caché anterior del navegador.
 
 ## 2026-12-30 · CN-020 y tres noticias sobre identidad
 
