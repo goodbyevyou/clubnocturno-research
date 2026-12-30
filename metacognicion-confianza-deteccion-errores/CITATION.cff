@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite esta edición como documento de trabajo; no es una publicación revisada por pares."
+title: "Confianza metacognitiva, detección de errores y revisión de decisiones"
+authors:
+  - family-names: "Velázquez González"
+    given-names: "Ernesto"
+  - name: "Club Nocturno Research"
+version: "0.1.0"
+date-released: 2026-12-30
+url: "https://goodbyevyou.github.io/clubnocturno-research/metacognicion-confianza-deteccion-errores/"
+repository-code: "https://github.com/goodbyevyou/clubnocturno-research"
+keywords:
+  - "metacognición"
+  - "confianza"
+  - "detección de errores"
+  - "revisión de decisiones"
+  - "carga cognitiva"
+  - "calibración"

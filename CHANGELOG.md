@@ -1,5 +1,9 @@
 # Historial de publicaciones
 
+## 2026-12-30 · CN-015 v0.1.0
+
+Nueva investigación sobre confianza, detección de errores y revisión de decisiones. Ampliación de CN-008, tres referencias verificadas, citación y actualización del catálogo, bio y sitemap.
+
 ## 2026-12-30 · CN-012 a CN-014 v0.1.0
 
 Tres documentos de trabajo sobre desconexión moral, repetición y juicio de verdad, e idealización romántica. Se amplían CN-006, CN-007 y CN-008 con referencias cruzadas. Se incorporan las nuevas rutas, archivos de citación y tres líneas al observatorio. La selección bibliográfica es narrativa y los protocolos permanecen sin ejecutar.
