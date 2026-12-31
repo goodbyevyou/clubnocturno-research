@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Club Nocturno | Enlaces oficiales</title>
 <meta name="description" content="Investigaciones científicas, noticias, catálogo editorial y redes sociales oficiales de Club Nocturno.">
@@ -74,16 +75,6 @@ footer p{margin:6px 0 0}#feedback:empty{display:none}
 <p>© 2026 Club Nocturno</p>
 </footer>
 </main>
-<script>
-const url="https://goodbyevyou.github.io/clubnocturno-research/bio/";
-const feedback=document.getElementById("feedback");
-document.getElementById("copy").addEventListener("click",async()=>{
- try{
-  if(navigator.share){await navigator.share({title:"Club Nocturno",url});return;}
-  await navigator.clipboard.writeText(url);
-  feedback.textContent="Enlace copiado.";
- }catch(error){if(error.name!=="AbortError")feedback.textContent=url;}
-});
-</script>
+<script src="../assets/bio-compartir.js" defer></script>
 </body>
 </html>
